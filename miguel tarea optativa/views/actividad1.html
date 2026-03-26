@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 1 - Programación Estructurada</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <nav>
+        <ul class="menu-list">
+            <li><a href="../index.html">Volver al Menú</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Actividad 1: Cotizador de Consultoría</h1>
+        <p><strong>Descripción:</strong> Esta actividad utiliza <em>programación estructurada</em> para calcular el presupuesto de un proyecto basándose en horas y tarifa. No usa clases, solo funciones lógicas.</p>
+
+        <section class="card">
+            <label for="horas">Horas estimadas:</label><br>
+            <input type="number" id="horas" placeholder="Ej: 40" style="padding: 5px; margin: 10px 0;"><br>
+            
+            <label for="precio">Precio por hora (€):</label><br>
+            <input type="number" id="precio" placeholder="Ej: 50" style="padding: 5px; margin: 10px 0;"><br>
+            
+            <button onclick="calcularPresupuesto()" style="padding: 10px; cursor: pointer; background: #2c3e50; color: white; border: none; border-radius: 4px;">
+                Calcular Total
+            </button>
+
+            <h3 id="resultado" style="margin-top: 20px; color: #2980b9;"></h3>
+        </section>
+    </main>
+
+    <script src="../js/actividad1.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 2 - Programación Orientada a Objetos</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <nav>
+        <ul class="menu-list">
+            <li><a href="../index.html">Volver al Menú</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Actividad 2: Gestión de Consultores (POO)</h1>
+        <p><strong>Descripción:</strong> Esta actividad utiliza <em>clases de JavaScript</em> para crear objetos "Consultor". Cada vez que añades uno, se instancia la clase y se ejecuta un método interno para mostrar su información.</p>
+
+        <section class="card">
+            <h3>Registrar Nuevo Consultor</h3>
+            <input type="text" id="nombreC" placeholder="Nombre del consultor" style="padding: 5px; width: 100%; margin: 10px 0;">
+            <input type="text" id="especialidadC" placeholder="Especialidad (Ej: Ciberseguridad)" style="padding: 5px; width: 100%; margin: 10px 0;">
+            
+            <button onclick="crearConsultor()" style="padding: 10px; cursor: pointer; background: #2c3e50; color: white; border: none; border-radius: 4px; width: 100%;">
+                Añadir al Equipo
+            </button>
+        </section>
+
+        <section id="listaConsultores" style="margin-top: 20px;">
+            </section>
+    </main>
+
+    <script src="../js/actividad2.js"></script>
+</body>
+</html>
